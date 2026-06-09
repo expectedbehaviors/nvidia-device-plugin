@@ -5,6 +5,7 @@ runtimeClass:
 
 # NVIDIA device plugin: exposes GPUs to the kubelet; DaemonSet runs on nodes with GPUs.
 nvidia-device-plugin:
+  allowDefaultNamespace: true
   runtimeClassName: nvidia
   nodeSelector:
     nvidia.com/gpu.present: "true"
