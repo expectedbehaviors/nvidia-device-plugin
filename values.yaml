@@ -1,0 +1,10 @@
+# RuntimeClass created by this chart (used by the plugin and GPU workloads). Name should match nvidia-device-plugin.runtimeClassName.
+runtimeClass:
+  name: nvidia
+  handler: nvidia
+
+# NVIDIA device plugin: exposes GPUs to the kubelet; DaemonSet runs on nodes with GPUs.
+nvidia-device-plugin:
+  runtimeClassName: nvidia
+  nodeSelector:
+    nvidia.com/gpu.present: "true"
