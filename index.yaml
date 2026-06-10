@@ -1,0 +1,27 @@
+apiVersion: v1
+entries:
+  nvidia-device-plugin:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-06-10T02:41:20.072665864Z"
+    dependencies:
+    - name: nvidia-device-plugin
+      repository: https://nvidia.github.io/k8s-device-plugin
+      version: 0.18.2
+    description: NVIDIA device plugin for Kubernetes with optional RuntimeClass for
+      the nvidia container runtime.
+    digest: 05d1169ff000e1f4bb5ff5973255d258c47c4b398b453caff0ae6333bf8056a1
+    home: https://github.com/NVIDIA/k8s-device-plugin
+    keywords:
+    - nvidia
+    - gpu
+    - device-plugin
+    kubeVersion: '>=1.22.0-0'
+    name: nvidia-device-plugin
+    sources:
+    - https://github.com/NVIDIA/k8s-device-plugin
+    type: application
+    urls:
+    - https://expectedbehaviors.github.io/nvidia-device-plugin/nvidia-device-plugin-1.0.0.tgz
+    version: 1.0.0
+generated: "2026-06-10T02:41:20.069985071Z"
