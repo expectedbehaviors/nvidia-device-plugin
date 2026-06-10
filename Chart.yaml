@@ -3,7 +3,7 @@ name: nvidia-device-plugin
 description: NVIDIA device plugin for Kubernetes with optional RuntimeClass for the nvidia container runtime.
 type: application
 version: 1.0.0
-appVersion: "0.18.2"
+appVersion: "1.0.0"
 kubeVersion: ">=1.22.0-0"
 keywords:
   - nvidia
